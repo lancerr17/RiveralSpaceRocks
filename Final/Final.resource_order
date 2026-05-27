@@ -1,0 +1,22 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"Obj_bullet","order":1,"path":"objects/Obj_bullet/Obj_bullet.yy",},
+    {"name":"Obj_button_help","order":6,"path":"objects/Obj_button_help/Obj_button_help.yy",},
+    {"name":"Obj_button_parent","order":4,"path":"objects/Obj_button_parent/Obj_button_parent.yy",},
+    {"name":"Obj_button_play","order":5,"path":"objects/Obj_button_play/Obj_button_play.yy",},
+    {"name":"Obj_button_quit","order":7,"path":"objects/Obj_button_quit/Obj_button_quit.yy",},
+    {"name":"Obj_controls","order":8,"path":"objects/Obj_controls/Obj_controls.yy",},
+    {"name":"Obj_game","order":3,"path":"objects/Obj_game/Obj_game.yy",},
+    {"name":"Obj_powerup_ghost","order":10,"path":"objects/Obj_powerup_ghost/Obj_powerup_ghost.yy",},
+    {"name":"Obj_powerup_spread","order":9,"path":"objects/Obj_powerup_spread/Obj_powerup_spread.yy",},
+    {"name":"Obj_rock","order":2,"path":"objects/Obj_rock/Obj_rock.yy",},
+    {"name":"rm_menu","order":1,"path":"rooms/rm_menu/rm_menu.yy",},
+    {"name":"snd_lose","order":3,"path":"sounds/snd_lose/snd_lose.yy",},
+    {"name":"snd_music","order":2,"path":"sounds/snd_music/snd_music.yy",},
+    {"name":"snd_rockdestroy","order":1,"path":"sounds/snd_rockdestroy/snd_rockdestroy.yy",},
+    {"name":"spr_button","order":1,"path":"sprites/spr_button/spr_button.yy",},
+    {"name":"spr_powerup_ghost","order":2,"path":"sprites/spr_powerup_ghost/spr_powerup_ghost.yy",},
+    {"name":"spr_powerup_spread","order":3,"path":"sprites/spr_powerup_spread/spr_powerup_spread.yy",},
+  ],
+}
